@@ -2,14 +2,14 @@
   "schema": 1,
   "kdf": {
     "algorithm": "PBKDF2-SHA256",
-    "salt": "0Y42w+SP+X6qdjMza3Vgbg==",
+    "salt": "mTPzinJwqyy+d8rHO0YmXg==",
     "iterations": 600000
   },
   "wrappedKey": {
     "algorithm": "AES-256-GCM",
-    "iv": "lk3zqeNn0ZPV3GbK",
-    "ciphertext": "9gFnm3x1p+14yqe4H2EKnHS6XYgTuIhLWMyjI4QnCkkU/4VZdW9OyY8qn6dMf5Y5",
+    "iv": "WhmC5gNnIgxr9Xd/",
+    "ciphertext": "r255PLPsk243Fqzggo7xXu/g60RKuEqZDJNJOb5fGRZxdCoGCobmwtuhAN5MyjWA",
     "aad": "story-studio-vault-key-v1"
   },
-  "root": "e3427f4678efaecdf4daf5549f42efce"
+  "root": "11831e12f9ebe176f3c52e62213e3214"
 }
