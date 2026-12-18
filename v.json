@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "kdf": {
+    "algorithm": "PBKDF2-SHA256",
+    "salt": "0Y42w+SP+X6qdjMza3Vgbg==",
+    "iterations": 600000
+  },
+  "wrappedKey": {
+    "algorithm": "AES-256-GCM",
+    "iv": "lk3zqeNn0ZPV3GbK",
+    "ciphertext": "9gFnm3x1p+14yqe4H2EKnHS6XYgTuIhLWMyjI4QnCkkU/4VZdW9OyY8qn6dMf5Y5",
+    "aad": "story-studio-vault-key-v1"
+  },
+  "root": "b5e7348cce55d01186343e3ae7f19f7d"
+}
